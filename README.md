@@ -1,7 +1,7 @@
 
 # Interactive Visualization of Structure-Activity Relationships in Antimalarial Compounds
 
-### Project Repository: https://github.com/pleaselukau/SAR-Visualization
+### Project Repository: https://github.com/harshelke180502/SAR-VISUALIZATION
 
 ### Deployed Application: https://sar-visualization.onrender.com/
 
